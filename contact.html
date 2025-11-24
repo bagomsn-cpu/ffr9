@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact Us - Future Farm Equipment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="legal-page">
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="Future Farm Equipment logo" class="brand-logo" />
+        <span class="brand-name">Future Farm Equipment</span>
+      </a>
+
+      <nav class="nav">
+        <a href="commercial-polytunnels.html">Commercial polytunnels</a>
+        <a href="replacement-polythene-nets.html">Tunnel covers</a>
+        <a href="substrate-gutter-systems.html">Substrate gutter</a>
+        <a href="customer-projects.html">Customer projects</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- OVERLAY MENU -->
+  <div class="overlay-menu" id="overlayMenu">
+    <div class="overlay-panel">
+      <button class="overlay-close" aria-label="Close menu">×</button>
+
+      <div class="overlay-section">
+        <p class="overlay-heading">Polytunnels &amp; Growing systems</p>
+        <a href="commercial-polytunnels.html" class="overlay-link">Commercial polytunnels</a>
+        <a href="replacement-polythene-nets.html" class="overlay-link">Tunnel covers</a>
+        <a href="substrate-gutter-systems.html" class="overlay-link">Substrate gutter</a>
+        <a href="customer-projects.html" class="overlay-link">Customer projects</a>
+      </div>
+
+      <div class="overlay-section">
+        <p class="overlay-heading">About Future Farm Equipment</p>
+        <a href="our-history.html" class="overlay-link">Our history</a>
+        <a href="our-mission.html" class="overlay-link">Our mission</a>
+        <a href="our-challenge.html" class="overlay-link">Our challenge</a>
+      </div>
+
+      <div class="overlay-section overlay-bottom">
+        <a href="contact.html" class="overlay-link overlay-link-accent">Contact us</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <div class="legal-container">
+      <h1>Contact Us</h1>
+      <p>
+        Whether you are planning a new project or looking to upgrade existing structures,
+        we would be pleased to discuss how Future Farm Equipment can support your farm.
+      </p>
+
+      <div class="contact-layout">
+        <div class="contact-box">
+          <h3>Company Details</h3>
+          <p><strong>Company:</strong> Future Farm Equipment</p>
+          <p>
+            <strong>Address:</strong><br />
+            FLAT A 8/F KINGSWELL COMMERCIAL TOWER<br />
+            171 LOCKHART ROAD<br />
+            WAN CHAI, HONG KONG
+          </p>
+          <p><strong>Email:</strong> info@futurefarm-equipment.com</p>
+          <p><strong>Scope:</strong> Supply of structures and components worldwide</p>
+
+          <div class="map-wrapper">
+            <iframe
+              src="https://maps.google.com/maps?q=171%20Lockhart%20Road%20Wan%20Chai%20Hong%20Kong&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="230"
+              style="border:0;"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <h3>Request a Call or Proposal</h3>
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Name / Company" />
+          </div>
+          <div class="form-row">
+            <input type="email" name="email" placeholder="Email" />
+          </div>
+          <div class="form-row">
+            <textarea name="message" rows="5" placeholder="Project location, crops, required systems, timelines"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full-width">Send Request</button>
+        </form>
+      </div>
+
+      <p style="margin-top:18px;">
+        By submitting this form you agree that we may contact you regarding your inquiry.
+      </p>
+
+      <p><a href="index.html">← Back to home</a></p>
+    </div>
+  </main>
+
+  <!-- MENU SCRIPT -->
+  <script>
+    (function () {
+      const menuToggle = document.querySelector('.menu-toggle');
+      const overlay = document.getElementById('overlayMenu');
+      const closeBtn = document.querySelector('.overlay-close');
+      const links = document.querySelectorAll('.overlay-link');
+
+      function openMenu() { document.body.classList.add('menu-open'); }
+      function closeMenu() { document.body.classList.remove('menu-open'); }
+
+      if (menuToggle) menuToggle.addEventListener('click', openMenu);
+      if (closeBtn) closeBtn.addEventListener('click', closeMenu);
+      links.forEach(l => l.addEventListener('click', closeMenu));
+      overlay.addEventListener('click', (e) => { if (e.target === overlay) closeMenu(); });
+    })();
+  </script>
+</body>
+</html>
